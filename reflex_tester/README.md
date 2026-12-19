@@ -67,4 +67,4 @@ None recorded.
 Finish `display()` so the score appears on a 7-segment digit.
 
 ## Related
-[potentiometer_tester](potentiometer_tester/README.md) is a separate sketch stored in this folder.
+[potentiometer_tester](../potentiometer_tester/README.md) is a separate sketch in its own folder.

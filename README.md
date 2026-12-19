@@ -7,7 +7,7 @@ My electronics projects. Each folder holds the sketch and a README with its part
 |---|---|---|
 | [Button Memory](btn_memory/README.md) | Blinks back the number of clicks | 5 Dec 2026 |
 | [Reflex Tester](reflex_tester/README.md) (display unfinished) | Press the button matching the lit LED | 6 Dec 2026 |
-| [Potentiometer Tester](reflex_tester/potentiometer_tester/README.md) | Knob controls LED brightness and a buzzer | 10 Dec 2026 |
+| [Potentiometer Tester](potentiometer_tester/README.md) | Knob controls LED brightness and a buzzer | 10 Dec 2026 |
 | [Water Level Sensor](water_sensor/README.md) | Lights more LEDs as water rises | 13 Dec 2026 |
 | [Sound Detector](sound_detector_led/README.md) | Flashes an LED on sound | 13 Dec 2026 |
 | [Light Sensor](LDR_with_led/README.md) | Blinks an LED in bright light | 13 Dec 2026 |
