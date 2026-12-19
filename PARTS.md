@@ -1,0 +1,24 @@
+# Parts List
+
+Worked out from the sketches. Quantities are the most used in one project, so there may be more.
+
+| Part | At least | Used in |
+|---|---|---|
+| Arduino Uno R3 clone (assumed) | 1 | All projects |
+| LEDs (yellow, green, red) | 3 | Reflex Tester, others |
+| Push buttons | 3 | Reflex Tester, Button Memory |
+| Potentiometer | 1 | Potentiometer Tester |
+| Passive buzzer | 1 | Potentiometer Tester |
+| LDR (light sensor) | 1 | Light Sensor |
+| Sound sensor, analog output | 1 | Sound Detector |
+| Water level sensor | 1 | Water Level Sensor |
+| PIR motion sensor | 1 | Motion-Sensing Fan |
+| SSD1306 OLED, 128x64, I2C | 1 | Motion-Sensing Fan |
+| Fan | 1 | Motion-Sensing Fan |
+| 5161AS 7-segment digit, common cathode | 1 | `LM393_infrared_detector_led` sketch |
+| LM393 infrared detector | 1 | `LM393_infrared_detector_led` sketch |
+
+## To confirm
+- Resistors: values and quantities
+- Relay or transistor used for the fan
+- Breadboard and jumper wires
