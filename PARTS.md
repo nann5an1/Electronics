@@ -8,7 +8,7 @@ Worked out from the sketches. Quantities are the most used in one project, so th
 | LEDs (yellow, green, red) | 4 | Joystick Servo, Reflex Tester, others |
 | Push buttons | 3 | Reflex Tester, Button Memory |
 | Potentiometer | 1 | Potentiometer Tester |
-| Passive buzzer | 1 | Potentiometer Tester |
+| Passive buzzer | 1 | Potentiometer Tester, Radar |
 | LDR (light sensor) | 1 | Light Sensor |
 | Sound sensor, analog output | 1 | Sound Detector |
 | Water level sensor | 1 | Water Level Sensor |
@@ -19,6 +19,9 @@ Worked out from the sketches. Quantities are the most used in one project, so th
 | LM393 infrared detector | 1 | `LM393_infrared_detector_led` sketch |
 | Joystick module (GND, 5V, VRX, VRY, SW) | 1 | Joystick Servo |
 | SG90 micro servo | 1 | Joystick Servo |
+| 28BYJ-48 stepper motor | 1 | Radar |
+| ULN2003 stepper driver board | 1 | Radar |
+| HC-SR04 ultrasonic sensor | 1 | Radar |
 
 ## To confirm
 - Resistors: values and quantities
