@@ -17,7 +17,7 @@ Tilting the MPU6050 tilts a plank in a window on the computer, and a ball rolls 
 |---|---|
 | A4 | MPU6050 SDA |
 | A5 | MPU6050 SCL |
-| 5V | MPU6050 VCC (to confirm: 5V or 3.3V) |
+| 5V | MPU6050 VCC |
 | GND | MPU6050 GND |
 
 On the Uno, A4 and A5 are the I2C pins, so `mpu.begin()` uses them without setting any pins in code.
