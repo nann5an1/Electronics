@@ -22,6 +22,7 @@ Worked out from the sketches. Quantities are the most used in one project, so th
 | 28BYJ-48 stepper motor | 1 | Radar |
 | ULN2003 stepper driver board | 1 | Radar |
 | HC-SR04 ultrasonic sensor | 1 | Radar |
+| MPU6050 accelerometer and gyro, I2C | 1 | Tilt Plank |
 
 ## To confirm
 - Resistors: values and quantities

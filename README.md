@@ -14,6 +14,7 @@ My electronics projects. Each folder holds the sketch and a README with its part
 | [Motion-Sensing Fan](motion_sensored_fan/README.md) | Runs a fan on movement, with an OLED status | 17 Dec 2026 |
 | [Joystick Servo](joystic_servo/README.md) | Joystick turns a servo and flips 4 LEDs | 25 Dec 2026 |
 | [Radar](radar/README.md) | Stepper swings, ultrasonic sensor measures, buzzer beeps under 15 cm | 26 Dec 2026 |
+| [Tilt Plank](tilt_plank/README.md) | Tilting an MPU6050 tilts a plank and rolls a ball on the computer screen | 27 Dec 2026 |
 
 ## More
 - [Ideas](IDEAS.md)
